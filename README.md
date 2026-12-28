@@ -33,6 +33,4 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sudoytext&layout=compact&theme=graywhite&hide_border=true&bg_color=ffffff&title_color=24292e&text_color=24292e" height="165" alt="Top Languages" />
 </p>
 
----
 
-> Clean gray · dark · white theme
