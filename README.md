@@ -29,8 +29,6 @@
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sudoytext&show_icons=true&theme=graywhite&hide_border=true&bg_color=ffffff&title_color=24292e&icon_color=24292e&text_color=24292e" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sudoytext&layout=compact&theme=graywhite&hide_border=true&bg_color=ffffff&title_color=24292e&text_color=24292e" height="165" alt="Top Languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=graywhite&hide_border=true&bg_color=ffffff&title_color=24292e&icon_color=24292e&text_color=24292e" alt="GitHub Stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=graywhite&hide_border=true&bg_color=ffffff&title_color=24292e&text_color=24292e" alt="Top Languages" />
 </p>
-
-
